@@ -14,13 +14,13 @@ Servidor de Jogos Multiplayer
 
 ## Descrição do Projeto
 
-A PMSA (Multiplayer Server Platform) foi desenvolvida como uma simulação de ambiente operacional voltado ao gerenciamento de servidores de jogos online. O projeto utiliza tecnologias de virtualização e automação para reproduzir tarefas comuns de administração de infraestrutura em ambientes Linux.
+A PMSA (Multiplayer Server Platform) foi desenvolvida como um projeto acadêmico para aplicação prática dos conceitos estudados na disciplina de Cloud Computing. O trabalho utiliza um cenário fictício de gerenciamento de servidores de jogos multiplayer como contexto para implementação das atividades propostas.
 
-A solução foi construída utilizando Docker para isolamento do ambiente e Apache para publicação do conteúdo web. Por meio de scripts Shell, diversas atividades administrativas podem ser executadas de forma automatizada, reduzindo a necessidade de intervenções manuais e tornando o gerenciamento mais organizado.
+O projeto foi construído utilizando Docker, Apache e Shell Script, permitindo explorar conceitos relacionados à virtualização, automação de tarefas, administração de sistemas Linux e gerenciamento de serviços. Por meio dos scripts desenvolvidos, é possível executar operações como atualização do sistema, criação de estruturas de diretórios, gerenciamento de usuários e permissões, geração de backups, deploy de aplicações web e monitoramento do ambiente.
 
-Entre as funcionalidades implementadas estão atualização do sistema operacional, criação de estruturas de diretórios relacionadas ao tema proposto, gerenciamento de usuários e permissões, monitoramento de recursos, geração de backups, deploy automatizado do site e emissão de relatórios operacionais.
+Além das rotinas automatizadas, foi criada uma página web estática com temática voltada a servidores de jogos multiplayer, utilizada para demonstrar o processo de publicação de conteúdo por meio do Apache executado dentro do container Docker.
 
-O projeto também disponibiliza uma página web estática que representa a PMSA Platform, permitindo demonstrar a integração entre os processos automatizados e a publicação de conteúdo em um servidor web.
+Dessa forma, o projeto tem como principal finalidade demonstrar, em um ambiente controlado de estudos, a utilização integrada das tecnologias e ferramentas abordadas durante a disciplina.
 
 ## Tecnologias Utilizadas
 
