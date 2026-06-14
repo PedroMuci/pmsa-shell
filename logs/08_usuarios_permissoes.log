@@ -1,0 +1,54 @@
+[2026-06-12 19:48:11] [OK] Grupo pmsa_ops criado
+[2026-06-12 19:48:11] [OK] Grupo pmsa_servidores criado
+[2026-06-12 19:48:11] [OK] Usuário pmsa_admin criado
+[2026-06-12 19:48:11] [OK] Usuário pmsa_servidor criado
+[2026-06-12 19:48:11] [OK] Permissões 750 aplicadas em /app/pmsa
+[2026-06-12 19:48:11] [OK] Permissões 770 aplicadas em /app/pmsa/servidores
+[2026-06-12 19:48:11] [OK] Permissões 755 aplicadas em /app/logs
+[2026-06-12 19:48:11] [OK] Permissões 750 aplicadas em /app/backups
+[2026-06-12 19:48:11] [OK] Configuração de usuários e permissões concluída
+[2026-06-14 19:03:23] [OK] Grupo pmsa_ops criado
+[2026-06-14 19:03:23] [OK] Grupo pmsa_servidores criado
+[2026-06-14 19:03:23] [OK] Usuário pmsa_admin criado
+[2026-06-14 19:03:23] [OK] Usuário pmsa_servidor criado
+[2026-06-14 19:03:23] [OK] Permissões 750 aplicadas em /app/pmsa
+[2026-06-14 19:03:23] [OK] Permissões 770 aplicadas em /app/pmsa/servidores
+[2026-06-14 19:03:23] [OK] Permissões 755 aplicadas em /app/logs
+[2026-06-14 19:03:23] [OK] Permissões 750 aplicadas em /app/backups
+[2026-06-14 19:03:23] [OK] Configuração de usuários e permissões concluída
+[2026-06-14 19:11:27] [OK] Grupo pmsa_ops criado
+[2026-06-14 19:11:27] [OK] Grupo pmsa_servidores criado
+[2026-06-14 19:11:27] [OK] Usuário pmsa_admin criado
+[2026-06-14 19:11:27] [OK] Usuário pmsa_servidor criado
+[2026-06-14 19:11:27] [OK] Permissões 750 aplicadas em /app/pmsa
+[2026-06-14 19:11:27] [OK] Permissões 770 aplicadas em /app/pmsa/servidores
+[2026-06-14 19:11:27] [OK] Permissões 755 aplicadas em /app/logs
+[2026-06-14 19:11:27] [OK] Permissões 750 aplicadas em /app/backups
+[2026-06-14 19:11:27] [OK] Configuração de usuários e permissões concluída
+[2026-06-14 19:11:28] [INFO] Grupo pmsa_ops já existe
+[2026-06-14 19:11:28] [INFO] Grupo pmsa_servidores já existe
+[2026-06-14 19:11:28] [INFO] Usuário pmsa_admin já existe
+[2026-06-14 19:11:28] [INFO] Usuário pmsa_servidor já existe
+[2026-06-14 19:11:28] [OK] Permissões 750 aplicadas em /app/pmsa
+[2026-06-14 19:11:28] [OK] Permissões 770 aplicadas em /app/pmsa/servidores
+[2026-06-14 19:11:28] [OK] Permissões 755 aplicadas em /app/logs
+[2026-06-14 19:11:28] [OK] Permissões 750 aplicadas em /app/backups
+[2026-06-14 19:11:28] [OK] Configuração de usuários e permissões concluída
+[2026-06-14 19:13:46] [OK] Grupo pmsa_ops criado
+[2026-06-14 19:13:46] [OK] Grupo pmsa_servidores criado
+[2026-06-14 19:13:46] [OK] Usuário pmsa_admin criado
+[2026-06-14 19:13:46] [OK] Usuário pmsa_servidor criado
+[2026-06-14 19:13:46] [OK] Permissões 750 aplicadas em /app/pmsa
+[2026-06-14 19:13:46] [OK] Permissões 770 aplicadas em /app/pmsa/servidores
+[2026-06-14 19:13:46] [OK] Permissões 755 aplicadas em /app/logs
+[2026-06-14 19:13:46] [OK] Permissões 750 aplicadas em /app/backups
+[2026-06-14 19:13:46] [OK] Configuração de usuários e permissões concluída
+[2026-06-14 19:34:26] [OK] Grupo pmsa_ops criado
+[2026-06-14 19:34:26] [OK] Grupo pmsa_servidores criado
+[2026-06-14 19:34:26] [OK] Usuário pmsa_admin criado
+[2026-06-14 19:34:26] [OK] Usuário pmsa_servidor criado
+[2026-06-14 19:34:26] [OK] Permissões 750 aplicadas em /app/pmsa
+[2026-06-14 19:34:26] [OK] Permissões 770 aplicadas em /app/pmsa/servidores
+[2026-06-14 19:34:26] [OK] Permissões 755 aplicadas em /app/logs
+[2026-06-14 19:34:26] [OK] Permissões 750 aplicadas em /app/backups
+[2026-06-14 19:34:26] [OK] Configuração de usuários e permissões concluída

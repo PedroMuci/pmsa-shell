@@ -1,0 +1,80 @@
+======================================
+  PMSA - RELATÓRIO OPERACIONAL
+======================================
+  Projeto: PMSA Multiplayer Server Platform
+  Tema: Servidor de Jogos Multiplayer
+  Aluno: Pedro Muci Saraiva Abdonur
+  Instituição: Unidavi
+  Data/Hora: 2026-06-14 19:34:56
+======================================
+
+--- ESPAÇO EM DISCO ---
+Filesystem      Size  Used Avail Use% Mounted on
+overlay        1007G  4.3G  952G   1% /
+
+--- USO DOS DIRETÓRIOS DO PROJETO ---
+76K	/app/pmsa
+4.0K	/app/pmsa/backups
+8.0K	/app/pmsa/deploy
+8.0K	/app/pmsa/jogadores
+8.0K	/app/pmsa/logs
+8.0K	/app/pmsa/matchmaking
+36K	/app/pmsa/servidores
+
+--- STATUS DO APACHE ---
+Apache: EM EXECUÇÃO
+
+Versão do Apache:
+Server version: Apache/2.4.52 (Ubuntu)
+Server built:   2026-06-03T15:42:24
+
+--- ÚLTIMOS BACKUPS ---
+-rwxr-x--- 1 root root 663 Jun 14 19:32 /app/backups/backup_pmsa_2026-06-14_19-32.tar.gz
+-rwxr-x--- 1 root root 663 Jun 14 19:13 /app/backups/backup_pmsa_2026-06-14_19-13.tar.gz
+-rwxr-x--- 1 root root 663 Jun 14 19:11 /app/backups/backup_pmsa_2026-06-14_19-11.tar.gz
+-rwxr-x--- 1 root root 664 Jun 14 19:02 /app/backups/backup_pmsa_2026-06-14_19-02.tar.gz
+-rwxr-x--- 1 root root 573 Jun 14 18:56 /app/backups/backup_pmsa_2026-06-14_18-56.tar.gz
+
+--- ÚLTIMOS LOGS ---
+total 32K
+-rwxr-xr-x 1 root root 1.3K Jun 14 19:34 relatorio_execucao.txt
+-rwxr-xr-x 1 root root 3.4K Jun 14 19:34 08_usuarios_permissoes.log
+-rwxr-xr-x 1 root root 3.1K Jun 14 19:33 07_monitoramento.log
+-rwxr-xr-x 1 root root 2.2K Jun 14 19:32 05_deploy.log
+-rwxr-xr-x 1 root root 2.7K Jun 14 19:32 04_backup.log
+-rwxr-xr-x 1 root root 2.6K Jun 14 19:31 03_estrutura.log
+-rwxr-xr-x 1 root root 3.5K Jun 14 19:31 02_apache.log
+-rwxr-xr-x 1 root root  812 Jun 14 19:24 01_update.log
+-rwxr-xr-x 1 root root  222 Jun 14 19:03 06_processos.log
+
+--- ARQUIVOS PUBLICADOS NO APACHE ---
+total 20K
+drwxr-xr-x 2 root root 4.0K Jun 14 19:32 assets
+-rwxr-xr-x 1 root root 4.2K Jun 14 19:32 index.html
+-rwxr-xr-x 1 root root 4.5K Jun 14 19:32 sobre.html
+
+--- USUÁRIOS DO PROJETO ---
+Usuário pmsa_admin:
+uid=999(pmsa_admin) gid=1000(pmsa_ops) groups=1000(pmsa_ops)
+
+Usuário pmsa_servidor:
+uid=998(pmsa_servidor) gid=1001(pmsa_servidores) groups=1001(pmsa_servidores)
+
+--- GRUPOS DO PROJETO ---
+Grupo pmsa_ops:
+pmsa_ops:x:1000:
+
+--- PERMISSÕES DOS DIRETÓRIOS ---
+total 32
+drwxr-x--- 8 pmsa_admin    pmsa_ops        4096 Jun 14 19:31 .
+drwxr-xr-x 1 root          root            4096 Jun 14 19:31 ..
+drwxr-x--- 2 pmsa_admin    pmsa_ops        4096 Jun 14 19:31 backups
+drwxr-x--- 2 pmsa_admin    pmsa_ops        4096 Jun 14 19:31 deploy
+drwxr-x--- 2 pmsa_admin    pmsa_ops        4096 Jun 14 19:31 jogadores
+drwxr-x--- 2 pmsa_admin    pmsa_ops        4096 Jun 14 19:31 logs
+drwxr-x--- 2 pmsa_admin    pmsa_ops        4096 Jun 14 19:31 matchmaking
+drwxrwx--- 6 pmsa_servidor pmsa_servidores 4096 Jun 14 19:31 servidores
+
+======================================
+  Relatório gerado em: 2026-06-14 19:34:56
+======================================

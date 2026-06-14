@@ -1,0 +1,62 @@
+[2026-06-12 19:47:46] [OK] CPU normal: 0.0%
+[2026-06-12 19:47:46] [OK] Memória normal: 9%
+[2026-06-12 19:47:46] [OK] Disco normal: 1%
+[2026-06-12 19:47:46] [OK] Apache em execução
+[2026-06-12 19:47:46] [OK] Monitoramento executado com sucesso
+[2026-06-12 19:51:18] [OK] CPU normal: 0.0%
+[2026-06-12 19:51:18] [OK] Memória normal: 9%
+[2026-06-12 19:51:18] [OK] Disco normal: 1%
+[2026-06-12 19:51:18] [ALERTA] Apache não está em execução
+[2026-06-12 19:51:18] [OK] Monitoramento executado com sucesso
+[2026-06-12 19:52:23] [OK] CPU normal: 0.0%
+[2026-06-12 19:52:23] [OK] Memória normal: 9%
+[2026-06-12 19:52:23] [OK] Disco normal: 1%
+[2026-06-12 19:52:23] [OK] Apache em execução
+[2026-06-12 19:52:23] [OK] Monitoramento executado com sucesso
+[2026-06-14 18:57:12] [OK] CPU normal: 0.0%
+[2026-06-14 18:57:12] [OK] Memória normal: 9%
+[2026-06-14 18:57:12] [OK] Disco normal: 1%
+[2026-06-14 18:57:12] [OK] Apache em execução
+[2026-06-14 18:57:12] [OK] Monitoramento executado com sucesso
+[2026-06-14 19:03:16] [INFO] Monitoramento iniciado
+[2026-06-14 19:03:16] [OK] CPU normal: 0.0%
+[2026-06-14 19:03:16] [OK] Memória normal: 9%
+[2026-06-14 19:03:16] [OK] Disco normal: 1%
+[2026-06-14 19:03:16] [OK] Apache em execução
+[2026-06-14 19:03:16] [OK] Monitoramento executado com sucesso
+[2026-06-14 19:03:20] [INFO] Monitoramento iniciado
+[2026-06-14 19:03:20] [OK] CPU normal: 0.0%
+[2026-06-14 19:03:20] [OK] Memória normal: 9%
+[2026-06-14 19:03:20] [OK] Disco normal: 1%
+[2026-06-14 19:03:20] [OK] Apache em execução
+[2026-06-14 19:03:20] [OK] Monitoramento executado com sucesso
+[2026-06-14 19:11:24] [INFO] Monitoramento iniciado
+[2026-06-14 19:11:24] [OK] CPU normal: 0.4%
+[2026-06-14 19:11:24] [OK] Memória normal: 9%
+[2026-06-14 19:11:24] [OK] Disco normal: 1%
+[2026-06-14 19:11:24] [OK] Apache em execução
+[2026-06-14 19:11:24] [OK] Monitoramento executado com sucesso
+[2026-06-14 19:11:25] [INFO] Monitoramento iniciado
+[2026-06-14 19:11:25] [OK] CPU normal: 0.0%
+[2026-06-14 19:11:26] [OK] Memória normal: 9%
+[2026-06-14 19:11:26] [OK] Disco normal: 1%
+[2026-06-14 19:11:26] [OK] Apache em execução
+[2026-06-14 19:11:26] [OK] Monitoramento executado com sucesso
+[2026-06-14 19:13:44] [INFO] Monitoramento iniciado
+[2026-06-14 19:13:44] [OK] CPU normal: 0.0%
+[2026-06-14 19:13:44] [OK] Memória normal: 9%
+[2026-06-14 19:13:44] [OK] Disco normal: 1%
+[2026-06-14 19:13:44] [OK] Apache em execução
+[2026-06-14 19:13:44] [OK] Monitoramento executado com sucesso
+[2026-06-14 19:13:45] [INFO] Monitoramento iniciado
+[2026-06-14 19:13:45] [OK] CPU normal: 0.0%
+[2026-06-14 19:13:45] [OK] Memória normal: 9%
+[2026-06-14 19:13:45] [OK] Disco normal: 1%
+[2026-06-14 19:13:45] [OK] Apache em execução
+[2026-06-14 19:13:45] [OK] Monitoramento executado com sucesso
+[2026-06-14 19:33:57] [INFO] Monitoramento iniciado
+[2026-06-14 19:33:57] [OK] CPU normal: 0.0%
+[2026-06-14 19:33:57] [OK] Memória normal: 9%
+[2026-06-14 19:33:57] [OK] Disco normal: 1%
+[2026-06-14 19:33:57] [OK] Apache em execução
+[2026-06-14 19:33:57] [OK] Monitoramento executado com sucesso

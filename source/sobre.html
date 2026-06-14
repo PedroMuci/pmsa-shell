@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre - PMSA Platform</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: #0a0a0a;
+            color: #fff;
+        }
+        header {
+            background: #111;
+            border-bottom: 2px solid #ff6b00;
+            padding: 20px 40px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        header h1 { color: #ff6b00; font-size: 24px; }
+        header p { color: #888; font-size: 14px; }
+        nav a {
+            color: #aaa;
+            text-decoration: none;
+            margin-left: 24px;
+            font-size: 14px;
+        }
+        nav a:hover { color: #ff6b00; }
+        .content {
+            max-width: 800px;
+            margin: 60px auto;
+            padding: 0 40px;
+        }
+        .content h2 { font-size: 32px; margin-bottom: 16px; }
+        .content h2 span { color: #ff6b00; }
+        .content p {
+            color: #888;
+            line-height: 1.8;
+            margin-bottom: 24px;
+            font-size: 16px;
+        }
+        .tech-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px;
+            margin-top: 40px;
+        }
+        .tech-card {
+            background: #111;
+            border: 1px solid #222;
+            border-radius: 10px;
+            padding: 20px;
+            text-align: center;
+        }
+        .tech-card h4 { color: #ff6b00; margin-bottom: 8px; }
+        .tech-card p { color: #666; font-size: 13px; }
+        footer {
+            text-align: center;
+            padding: 32px;
+            border-top: 1px solid #222;
+            color: #444;
+            font-size: 13px;
+            margin-top: 60px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div>
+            <h1>PMSA Platform</h1>
+            <p>Multiplayer Server Platform</p>
+        </div>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="sobre.html">Sobre</a>
+        </nav>
+    </header>
+
+    <div class="content">
+        <h2>Sobre a <span>PMSA Platform</span></h2>
+        <p>
+            A PMSA Multiplayer Server Platform é uma plataforma de infraestrutura cloud desenvolvida
+            para o provisionamento automático de servidores de jogos multiplayer. O sistema simula
+            um ambiente real de cloud computing, onde servidores são criados e encerrados
+            dinamicamente conforme a demanda dos jogadores.
+        </p>
+        <p>
+            O ambiente é executado em containers Docker sobre um sistema Linux Ubuntu Server,
+            com scripts Shell automatizando tarefas operacionais como deploy, backup, monitoramento
+            e gerenciamento de permissões — simulando rotinas reais de um profissional DevOps.
+        </p>
+        <p>
+            Os servidores de jogos são organizados por título, cada um com sua própria estrutura
+            de diretórios, logs e configurações dentro do ambiente Linux containerizado.
+        </p>
+
+        <div class="tech-grid">
+            <div class="tech-card">
+                <h4>Linux Ubuntu</h4>
+                <p>Sistema operacional base do ambiente de servidores</p>
+            </div>
+            <div class="tech-card">
+                <h4>Docker</h4>
+                <p>Containerização e isolamento do ambiente</p>
+            </div>
+            <div class="tech-card">
+                <h4>Apache</h4>
+                <p>Servidor web para publicação dos arquivos estáticos</p>
+            </div>
+            <div class="tech-card">
+                <h4>Shell Script</h4>
+                <p>Automação de tarefas operacionais</p>
+            </div>
+            <div class="tech-card">
+                <h4>FastAPI</h4>
+                <p>Backend da plataforma de matchmaking</p>
+            </div>
+            <div class="tech-card">
+                <h4>PostgreSQL</h4>
+                <p>Banco de dados dos servidores e jogadores</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>PMSA Multiplayer Server Platform &copy; 2026 — Infraestrutura Cloud Distribuída</p>
+    </footer>
+</body>
+</html>

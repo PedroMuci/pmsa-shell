@@ -1,0 +1,10 @@
+services:
+  pmsa-linux:
+    build: .
+    container_name: pmsa-shell
+    ports:
+      - "9090:80"
+    volumes:
+      - ./logs:/app/logs
+      - ./backups:/app/backups
+      - ./evidencias:/app/evidencias
