@@ -24,4 +24,4 @@ RUN mkdir -p /app/logs /app/backups /app/evidencias
 
 EXPOSE 80
 
-CMD ["tail", "-f", "/dev/null"]
+CMD ["apache2ctl", "-D", "FOREGROUND"]
